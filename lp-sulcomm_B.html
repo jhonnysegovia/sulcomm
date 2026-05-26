@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telefonia VoIP para Empresas em SC | Sulcomm</title>
+<meta name="description" content="Central telefônica IP estável, com suporte humano local em Santa Catarina. Sem queda, sem perder chamada, sem dor de cabeça na migração.">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KBGQ4Q8F');</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --azul: #0F4C91;
+    --azul-escuro: #083170;
+    --azul-claro: #E8F0FB;
+    --verde: #1B7A4E;
+    --verde-claro: #E6F4EE;
+    --cinza-bg: #F5F5F3;
+    --cinza-borda: #E0DDD6;
+    --texto: #1A1A1A;
+    --texto-medio: #4A4A4A;
+    --texto-leve: #737373;
+    --branco: #FFFFFF;
+    --fonte-titulo: 'Montserrat', sans-serif;
+    --fonte-corpo: 'DM Sans', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--fonte-corpo);
+    color: var(--texto);
+    background: var(--branco);
+    line-height: 1.6;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* NAV */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--branco);
+    border-bottom: 1px solid var(--cinza-borda);
+    padding: 14px 0;
+  }
+  .nav-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo { height: 44px; }
+  @media (max-width: 768px) { .logo { height: 34px; } }
+  .nav-cta {
+    background: var(--azul);
+    color: var(--branco);
+    font-family: var(--fonte-corpo);
+    font-weight: 500;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.2s;
+    white-space: nowrap;
+  }
+  .nav-cta:hover { background: var(--azul-escuro); }
+
+  /* CONTAINER */
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--cinza-bg);
+    padding: 72px 0 64px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 480px; height: 480px;
+    border-radius: 50%;
+    background: var(--azul-claro);
+    opacity: 0.5;
+  }
+  .hero-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--verde-claro);
+    color: var(--verde);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #B8E0CC;
+  }
+  .hero-badge span { width: 7px; height: 7px; background: var(--verde); border-radius: 50%; display: block; }
+  .hero h1 {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(28px, 3.2vw, 42px);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--texto);
+    margin-bottom: 20px;
+    letter-spacing: -0.3px;
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--azul);
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: var(--texto-medio);
+    margin-bottom: 32px;
+    line-height: 1.65;
+    font-weight: 300;
+  }
+  .hero-ctas {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 36px;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #25D366;
+    color: var(--branco);
+    font-family: var(--fonte-corpo);
+    font-weight: 500;
+    font-size: 15px;
+    padding: 14px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: filter 0.2s, transform 0.15s;
+  }
+  .btn-primary:hover { filter: brightness(0.93); transform: translateY(-1px); }
+  .btn-primary svg { width: 18px; height: 18px; flex-shrink: 0; }
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: var(--azul);
+    font-family: var(--fonte-corpo);
+    font-weight: 500;
+    font-size: 15px;
+    padding: 14px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: 1.5px solid var(--azul);
+    transition: background 0.2s;
+  }
+  .btn-secondary:hover { background: var(--azul-claro); }
+  .hero-trust {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--texto-leve);
+  }
+  .hero-trust-dots { display: flex; gap: 4px; }
+  .hero-trust-dot {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    background: var(--azul-claro);
+    border: 2px solid var(--branco);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 600; color: var(--azul);
+  }
+
+  /* HERO CARD */
+  .hero-card {
+    background: var(--branco);
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 32px rgba(15,76,145,0.10), 0 1px 4px rgba(0,0,0,0.06);
+    border: 1px solid var(--cinza-borda);
+  }
+  .hero-card h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .hero-card p {
+    font-size: 13px;
+    color: var(--texto-leve);
+    margin-bottom: 24px;
+  }
+  .form-group { margin-bottom: 14px; }
+  .form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--texto-medio);
+    margin-bottom: 5px;
+  }
+  .form-group input,
+  .form-group select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid var(--cinza-borda);
+    border-radius: 7px;
+    font-family: var(--fonte-corpo);
+    font-size: 14px;
+    color: var(--texto);
+    background: var(--branco);
+    transition: border-color 0.2s;
+    -webkit-appearance: none;
+  }
+  .form-group input:focus,
+  .form-group select:focus {
+    outline: none;
+    border-color: var(--azul);
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .btn-form {
+    width: 100%;
+    padding: 14px;
+    background: var(--azul);
+    color: var(--branco);
+    border: none;
+    border-radius: 8px;
+    font-family: var(--fonte-corpo);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    margin-top: 4px;
+  }
+  .btn-form:hover { background: var(--azul-escuro); transform: translateY(-1px); }
+  .form-nota {
+    text-align: center;
+    font-size: 12px;
+    color: var(--texto-leve);
+    margin-top: 10px;
+  }
+
+  /* LOGOS MARQUEE */
+  .logos-bar {
+    padding: 28px 0;
+    border-bottom: 1px solid var(--cinza-borda);
+    background: var(--branco);
+    overflow: hidden;
+  }
+  .logos-label {
+    text-align: center;
+    font-size: 12px;
+    color: var(--texto-leve);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .logos-track-wrapper {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+  }
+  .logos-track-wrapper::before,
+  .logos-track-wrapper::after {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 80px;
+    z-index: 2;
+    pointer-events: none;
+  }
+  .logos-track-wrapper::before { left: 0; background: linear-gradient(to right, var(--branco), transparent); }
+  .logos-track-wrapper::after  { right: 0; background: linear-gradient(to left,  var(--branco), transparent); }
+  .logos-track {
+    display: flex;
+    align-items: center;
+    gap: 72px;
+    width: max-content;
+    padding: 0 36px;
+    will-change: transform;
+  }
+  .logos-track img {
+    height: 92px;
+    width: auto;
+    max-width: 240px;
+    object-fit: contain;
+    filter: grayscale(100%);
+    opacity: 0.55;
+    transition: opacity 0.2s;
+    flex-shrink: 0;
+  }
+  .logos-track img:hover { opacity: 0.8; }
+  @keyframes marquee-scroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(var(--marquee-shift)); }
+  }
+
+  /* PARCERIA */
+  .parceria-bar {
+    background: var(--azul-claro);
+    border-bottom: 1px solid #C8D9F0;
+    padding: 16px 0;
+  }
+  .parceria-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 14px;
+    color: var(--azul-escuro);
+    font-weight: 500;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+  .parceria-inner strong { font-weight: 700; }
+  .parceria-badge {
+    background: var(--azul);
+    color: var(--branco);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  /* SECTIONS */
+  section { padding: 80px 0; }
+  .section-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--azul);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 10px;
+  }
+  .section-titulo {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(24px, 2.6vw, 34px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--texto);
+    margin-bottom: 14px;
+    letter-spacing: -0.3px;
+  }
+  .section-sub {
+    font-size: 17px;
+    color: var(--texto-medio);
+    font-weight: 300;
+    max-width: 540px;
+    line-height: 1.65;
+  }
+
+  /* OBJEÇÕES */
+  .objections { background: var(--cinza-bg); }
+  .obj-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 48px;
+  }
+  .obj-card {
+    background: var(--branco);
+    border-radius: 12px;
+    padding: 28px;
+    border: 1px solid var(--cinza-borda);
+  }
+  .obj-pergunta {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--texto);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .obj-icone {
+    width: 36px; height: 36px;
+    border-radius: 8px;
+    background: var(--azul-claro);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .obj-icone svg {
+    width: 18px; height: 18px;
+    stroke: var(--azul);
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .obj-resposta {
+    font-size: 15px;
+    color: var(--texto-medio);
+    line-height: 1.7;
+    padding-left: 38px;
+  }
+
+  /* COMO FUNCIONA */
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin-top: 56px;
+    position: relative;
+  }
+  .steps-grid::before {
+    content: '';
+    position: absolute;
+    top: 32px;
+    left: calc(16.6% + 16px);
+    right: calc(16.6% + 16px);
+    height: 1.5px;
+    background: var(--cinza-borda);
+    z-index: 0;
+  }
+  .step {
+    text-align: center;
+    padding: 0 24px;
+    position: relative;
+    z-index: 1;
+  }
+  .step-num {
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    background: var(--azul);
+    color: var(--branco);
+    font-family: var(--fonte-titulo);
+    font-size: 22px;
+    font-weight: 800;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 20px;
+    position: relative;
+    z-index: 1;
+  }
+  .step h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .step p {
+    font-size: 16px;
+    color: var(--texto-medio);
+    line-height: 1.65;
+  }
+  .step-nota {
+    display: inline-block;
+    background: var(--verde-claro);
+    color: var(--verde);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-top: 12px;
+    border: 1px solid #B8E0CC;
+  }
+
+  /* BENEFÍCIOS */
+  .beneficios { background: var(--cinza-bg); }
+  .ben-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 48px;
+  }
+  .ben-card {
+    background: var(--branco);
+    border-radius: 12px;
+    padding: 24px;
+    border: 1px solid var(--cinza-borda);
+  }
+  .ben-icon {
+    width: 48px; height: 48px;
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 14px;
+  }
+  .ben-icon svg { width: 22px; height: 22px; stroke: #fff; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .ben-card h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .ben-card p { font-size: 16px; color: var(--texto-medio); line-height: 1.6; }
+
+  /* DEPOIMENTOS */
+  .dep-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 48px;
+  }
+  .dep-card {
+    background: var(--cinza-bg);
+    border-radius: 12px;
+    padding: 28px;
+    border: 1px solid var(--cinza-borda);
+  }
+  .dep-stars { color: #F5A623; font-size: 15px; margin-bottom: 14px; }
+  .dep-texto {
+    font-size: 16px;
+    color: var(--texto-medio);
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-style: italic;
+  }
+  .dep-autor { display: flex; align-items: center; gap: 10px; }
+  .dep-avatar {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--azul-claro);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 600; color: var(--azul);
+    flex-shrink: 0;
+  }
+  .dep-nome { font-size: 13px; font-weight: 600; }
+  .dep-cargo { font-size: 12px; color: var(--texto-leve); }
+
+  /* ATENDIMENTO LOCAL */
+  .local { background: var(--azul); color: var(--branco); padding: 64px 0; }
+  .local-inner {
+    max-width: 1080px; margin: 0 auto; padding: 0 24px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;
+  }
+  .local .section-label { color: rgba(255,255,255,0.65); }
+  .local .section-titulo { color: var(--branco); }
+  .local .section-sub { color: rgba(255,255,255,0.8); }
+  .cidades-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 24px;
+  }
+  .cidade-item {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 16px; color: rgba(255,255,255,0.9);
+  }
+  .cidade-item::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: #7EC8A4;
+    flex-shrink: 0;
+  }
+  .local-remoto {
+    margin-top: 20px;
+    font-size: 16px;
+    color: rgba(255,255,255,0.6);
+    padding-top: 16px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+  }
+  .local-unifique {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    padding: 20px;
+  }
+  .local-unifique p { font-size: 16px; color: rgba(255,255,255,0.8); line-height: 1.6; margin-top: 8px; }
+  .local-unifique strong { color: var(--branco); font-weight: 600; }
+  .unifique-label {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.9);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border: 1px solid rgba(255,255,255,0.25);
+  }
+
+  /* CTA FINAL */
+  .cta-final {
+    background: var(--cinza-bg);
+    padding: 80px 0;
+    text-align: center;
+  }
+  .cta-final .section-titulo { margin: 0 auto 14px; max-width: 600px; }
+  .cta-final .section-sub { margin: 0 auto 36px; text-align: center; }
+  .cta-final-btns {
+    display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;
+  }
+  .btn-whats {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: #25D366; color: var(--branco);
+    font-family: var(--fonte-corpo); font-weight: 600; font-size: 16px;
+    padding: 16px 32px; border-radius: 10px; text-decoration: none;
+    transition: filter 0.2s, transform 0.15s;
+    box-shadow: 0 4px 16px rgba(37,211,102,0.3);
+  }
+  .btn-whats:hover { filter: brightness(0.93); transform: translateY(-2px); }
+  .btn-whats svg { width: 22px; height: 22px; flex-shrink: 0; }
+  .btn-proposta {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: transparent; color: var(--azul);
+    font-family: var(--fonte-corpo); font-weight: 500; font-size: 15px;
+    padding: 16px 28px; border-radius: 10px; text-decoration: none;
+    border: 1.5px solid var(--azul); transition: background 0.2s;
+  }
+  .btn-proposta:hover { background: var(--azul-claro); }
+  .cta-nota { font-size: 16px; color: var(--texto-leve); margin-top: 20px; }
+
+  /* FOOTER */
+  footer {
+    background: var(--texto);
+    color: rgba(255,255,255,0.6);
+    padding: 32px 0;
+    font-size: 13px;
+    text-align: center;
+  }
+  footer strong { color: rgba(255,255,255,0.9); }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    .hero::before { display: none; }
+    .steps-grid { grid-template-columns: 1fr; gap: 40px; }
+    .steps-grid::before { display: none; }
+    .local-inner { grid-template-columns: 1fr; gap: 36px; }
+    .form-row { grid-template-columns: 1fr; }
+    .hero-ctas { flex-direction: column; }
+    .hero-ctas a { text-align: center; justify-content: center; }
+    section { padding: 56px 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- GTM noscript -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KBGQ4Q8F" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <img src="https://sulcomm.com.br/wp-content/uploads/2024/08/Logo_Sulcomm_primario-e1725983680880.png" alt="Sulcomm" class="logo">
+    <a href="https://api.whatsapp.com/send?phone=554730419005&text=Ol%C3%A1%2C+vim+pelo+site+e+gostaria+de+um+or%C3%A7amento." class="nav-cta" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><span></span>Central Telefônica em Nuvem PABX</div>
+      <h1>Sua empresa atende sem <em>perder chamada</em>, sem queda e sem dor de cabeça.</h1>
+      <p class="hero-sub"><b>Telefonia VoIP profissional</b> com suporte humano local em Blumenau e região de Santa Catarina. Você mantém seu número, sua operadora e seus ramais existentes.</p>
+      <div class="hero-ctas">
+        <a href="https://api.whatsapp.com/send?phone=554730419005&text=Ol%C3%A1%2C+vim+pelo+site+e+gostaria+de+um+or%C3%A7amento+para+telefonia+VoIP." class="btn-primary" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.122 1.528 5.859L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.651-.52-5.165-1.424l-.371-.22-3.763.896.912-3.667-.242-.378A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Falar com especialista
+        </a>
+        <a href="#formulario" class="btn-secondary">Solicitar proposta</a>
+      </div>
+      <div class="hero-trust">
+        Mais de 30 anos atendendo empresas em SC
+      </div>
+    </div>
+
+    <!-- FORMULÁRIO -->
+    <div class="hero-card" id="formulario">
+      <h3>Solicite uma proposta gratuita</h3>
+      <p>Retorno em até 24 horas. Sem compromisso.</p>
+      <form name="lead-sulcomm" method="POST" action="https://sulcomm.com.br/wp-json/contact-form-7/v1/contact-forms/XXXXXXX/feedback" id="lead-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+          </div>
+          <div class="form-group">
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="empresa" placeholder="Nome da empresa" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="telefone">WhatsApp</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(47) 9 9999-9999" required>
+        </div>
+        <div class="form-group">
+          <label for="segmento">Segmento da empresa</label>
+          <select id="segmento" name="segmento">
+            <option value="">Selecione...</option>
+            <option>Clínica / Saúde</option>
+            <option>Imobiliária</option>
+            <option>Escritório / Contabilidade</option>
+            <option>Indústria</option>
+            <option>Comércio / Varejo</option>
+            <option>Advocacia</option>
+            <option>Educação</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="situacao">Situação atual</label>
+          <select id="situacao" name="situacao">
+            <option value="">Selecione...</option>
+            <option>Tenho telefonia e quero melhorar</option>
+            <option>Estou estruturando do zero</option>
+            <option>Quero reduzir o custo atual</option>
+            <option>Minha telefonia cai / tem problemas</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="origem">Como nos encontrou?</label>
+          <select id="origem" name="origem">
+            <option value="">Selecione...</option>
+            <option>Google</option>
+            <option>Indicação</option>
+            <option>Instagram</option>
+            <option>LinkedIn</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-form">Quero receber minha proposta</button>
+        <p class="form-nota">Sem spam. Seus dados são usados somente para contato.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- PARCERIA UNIFIQUE -->
+<div class="parceria-bar">
+  <div class="parceria-inner">
+    <span class="parceria-badge">Parceria oficial</span>
+    <strong>Sulcomm é parceiro credenciado da Unifique Telecom</strong>
+  </div>
+</div>
+
+<!-- LOGOS -->
+<div class="logos-bar">
+  <div class="container">
+    <p class="logos-label">Empresas que confiam na Sulcomm</p>
+  </div>
+  <div class="logos-track-wrapper">
+    <div class="logos-track" id="logos-track">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/bermo-150x150.png" alt="Bermo">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/09/5-150x150.png" alt="Unimed">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/fiat-rivel-logo-150x150.png" alt="Fiat Rivel">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/09/2-150x150.png" alt="Seara">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/all4labels_brasil_logo-150x150.jpeg" alt="All4Labels">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/bermo-150x150.png" alt="Bermo" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/09/5-150x150.png" alt="Unimed" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/fiat-rivel-logo-150x150.png" alt="Fiat Rivel" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/09/2-150x150.png" alt="Seara" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/all4labels_brasil_logo-150x150.jpeg" alt="All4Labels" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/bermo-150x150.png" alt="Bermo" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/09/5-150x150.png" alt="Unimed" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/fiat-rivel-logo-150x150.png" alt="Fiat Rivel" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/09/2-150x150.png" alt="Seara" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/all4labels_brasil_logo-150x150.jpeg" alt="All4Labels" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/bermo-150x150.png" alt="Bermo" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/09/5-150x150.png" alt="Unimed" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/fiat-rivel-logo-150x150.png" alt="Fiat Rivel" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/09/2-150x150.png" alt="Seara" aria-hidden="true">
+      <img src="https://sulcomm.com.br/wp-content/uploads/2024/11/all4labels_brasil_logo-150x150.jpeg" alt="All4Labels" aria-hidden="true">
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  var track = document.getElementById('logos-track');
+  if (!track) return;
+  var wrapper = track.parentElement;
+
+  function initMarquee() {
+    var trackW = track.scrollWidth;
+    var viewW  = wrapper.offsetWidth;
+    var quarter = trackW / 4;
+
+    var offset = (quarter - viewW) / 2;
+    if (offset < 0) offset = 0;
+
+    track.style.transform = 'translateX(-' + offset + 'px)';
+    track.style.setProperty('--marquee-shift', '-' + quarter + 'px');
+    track.style.animation = 'marquee-scroll 28s linear infinite';
+    track.style.animationDelay = '-' + (offset / quarter * 28) + 's';
+
+    track.addEventListener('mouseenter', function() { track.style.animationPlayState = 'paused'; });
+    track.addEventListener('mouseleave', function() { track.style.animationPlayState = 'running'; });
+  }
+
+  if (document.readyState === 'complete') {
+    initMarquee();
+  } else {
+    window.addEventListener('load', initMarquee);
+  }
+})();
+</script>
+
+<!-- BENEFÍCIOS -->
+<section class="beneficios">
+  <div class="container">
+    <p class="section-label">O que muda na prática</p>
+    <h2 class="section-titulo">O que sua empresa ganha</h2>
+    <p class="section-sub">Além da redução de custo, sua operação fica mais profissional desde o primeiro dia.</p>
+    <div class="ben-grid">
+
+      <div class="ben-card">
+        <div class="ben-icon" style="background: #22C55E;">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 013.08 4.18 2 2 0 015.07 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L9.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </div>
+        <h3>Menos chamadas perdidas</h3>
+        <p>Fila de espera, URA e redirecionamento automático garantem que nenhuma ligação fique sem atendimento.</p>
+      </div>
+
+      <div class="ben-card">
+        <div class="ben-icon" style="background: #3B82F6;">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <h3>Ramais para toda a equipe</h3>
+        <p>Cada colaborador tem seu ramal, no telefone físico, computador ou celular. Transferências internas sem custo.</p>
+      </div>
+
+      <div class="ben-card">
+        <div class="ben-icon" style="background: #A855F7;">
+          <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        </div>
+        <h3>Controle de chamadas</h3>
+        <p>Relatórios completos de ligações recebidas, realizadas, perdidas e tempo médio de atendimento.</p>
+      </div>
+
+      <div class="ben-card">
+        <div class="ben-icon" style="background: #F97316;">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3>Atendimento fora do horário</h3>
+        <p>Configure mensagens automáticas para depois do expediente. Cliente liga e recebe orientação, não silêncio.</p>
+      </div>
+
+      <div class="ben-card">
+        <div class="ben-icon" style="background: #EF4444;">
+          <svg viewBox="0 0 24 24"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+        </div>
+        <h3>Gravação de chamadas</h3>
+        <p>Todas as ligações podem ser gravadas para treinamento, auditoria e resolução de conflitos com clientes.</p>
+      </div>
+
+      <div class="ben-card">
+        <div class="ben-icon" style="background: #14B8A6;">
+          <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+        </div>
+        <h3>Redução de custo real</h3>
+        <p>Empresas que migraram para o VoIP relatam redução significativa na conta mensal de telefonia.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section>
+  <div class="container">
+    <p class="section-label">Processo simples</p>
+    <h2 class="section-titulo">Como funciona a implantação</h2>
+    <p class="section-sub">Três passos. Sem obra, sem técnico no escritório por dias, sem treinamento complicado.</p>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Análise gratuita</h3>
+        <p>Entendemos quantos ramais você precisa, como sua equipe trabalha e qual o melhor plano para o seu perfil.</p>
+        <span class="step-nota">30 minutos de conversa</span>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Configuração remota</h3>
+        <p>Nossa equipe técnica configura todo o sistema. Sem obras, sem cabos novos. Sua operação não para em nenhum momento.</p>
+        <span class="step-nota">Em paralelo ao seu dia</span>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Empresa funcionando</h3>
+        <p>Em até 48 horas sua empresa já está atendendo com telefonia profissional. Suporte incluso desde o primeiro dia.</p>
+        <span class="step-nota">Até 48h para estar ativo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OBJEÇÕES -->
+<section class="objections">
+  <div class="container">
+    <p class="section-label">Respondendo suas dúvidas</p>
+    <h2 class="section-titulo">As perguntas que todo gestor faz antes de decidir</h2>
+    <p class="section-sub">Se você já pensou em alguma dessas, a resposta está aqui.</p>
+    <div class="obj-grid">
+
+      <div class="obj-card">
+        <div class="obj-pergunta">
+          <div class="obj-icone"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+          "Vai cair igual ao que tenho hoje?"
+        </div>
+        <p class="obj-resposta">A infraestrutura VoIP da Sulcomm opera sobre a rede da Unifique, com redundância ativa. Em mais de 30 anos atendendo empresas em SC, nunca tivemos relato de queda prolongada em horário comercial. Se houver qualquer instabilidade, nossa equipe técnica age antes que você perceba.</p>
+      </div>
+
+      <div class="obj-card">
+        <div class="obj-pergunta">
+          <div class="obj-icone"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+          "Vou perder meu número atual?"
+        </div>
+        <p class="obj-resposta">Não. Portamos seu número fixo para o VoIP sem custo adicional. Você continua recebendo ligações no mesmo número que seus clientes já conhecem. O processo leva em média 3 a 5 dias úteis e acontece sem interrupção do serviço.</p>
+      </div>
+
+      <div class="obj-card">
+        <div class="obj-pergunta">
+          <div class="obj-icone"><svg viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z"/></svg></div>
+          "E se der problema? Tem suporte humano?"
+        </div>
+        <p class="obj-resposta">Sim. Você fala com um técnico, não com um robô. Nosso suporte atende por WhatsApp e telefone em horário comercial. Para empresas em Blumenau e região, podemos enviar um técnico presencialmente quando necessário.</p>
+      </div>
+
+      <div class="obj-card">
+        <div class="obj-pergunta">
+          <div class="obj-icone"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></div>
+          "A migração vai parar minha empresa?"
+        </div>
+        <p class="obj-resposta">A implantação é feita sem interromper seu funcionamento. Configuramos tudo em paralelo, testamos antes de virar a chave e só ativamos quando tudo estiver validado. A maioria das empresas nem percebe o momento da transição.</p>
+      </div>
+
+      <div class="obj-card">
+        <div class="obj-pergunta">
+          <div class="obj-icone"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+          "Quanto vou gastar? Tem fidelidade?"
+        </div>
+        <p class="obj-resposta">Cada empresa tem uma necessidade diferente, por isso trabalhamos com orçamento personalizado. Não temos contrato de fidelidade mínimo nem taxa de instalação oculta. O valor é calculado de acordo com o número de ramais e o perfil de uso da sua equipe.</p>
+      </div>
+
+      <div class="obj-card">
+        <div class="obj-pergunta">
+          <div class="obj-icone"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 013.08 4.18 2 2 0 015.07 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L9.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          "Minha equipe usa celular. Funciona?"
+        </div>
+        <p class="obj-resposta">Funciona perfeitamente. Com o VoIP da Sulcomm, cada colaborador instala um ramal no próprio celular. A empresa liga de número fixo, o cliente atende com número profissional e a equipe pode estar em qualquer lugar do Brasil.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section>
+  <div class="container">
+    <p class="section-label">Quem já usa</p>
+    <h2 class="section-titulo">O que dizem sobre a Sulcomm</h2>
+    <p class="section-sub">Avaliações reais do Google Meu Negócio.</p>
+    <div class="dep-grid">
+
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-texto">"Atendimento nota 10, equipe muito bem preparada e suporte ágil. Recomendo fortemente a Sulcomm para qualquer empresa."</p>
+        <div class="dep-autor">
+          <div class="dep-avatar">RM</div>
+          <div>
+            <p class="dep-nome">Ricardo M.</p>
+            <p class="dep-cargo">Google Meu Negócio</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-texto">"A migração para o PABX em nuvem foi um sucesso e reduziu nossos custos significativamente. Empresa séria com ótimos profissionais."</p>
+        <div class="dep-autor">
+          <div class="dep-avatar">GB</div>
+          <div>
+            <p class="dep-nome">Guilherme B.</p>
+            <p class="dep-cargo">Google Meu Negócio</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-texto">"O sistema VoIP é extremamente estável e o suporte humano faz toda a diferença. Sempre fomos muito bem atendidos."</p>
+        <div class="dep-autor">
+          <div class="dep-avatar">MP</div>
+          <div>
+            <p class="dep-nome">Mariana P.</p>
+            <p class="dep-cargo">Google Meu Negócio</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-texto">"A flexibilidade de atender chamadas de qualquer lugar facilitou muito nossa operação no dia a dia. Excelente solução."</p>
+        <div class="dep-autor">
+          <div class="dep-avatar">LF</div>
+          <div>
+            <p class="dep-nome">Lucas F.</p>
+            <p class="dep-cargo">Google Meu Negócio</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dep-card">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-texto">"Profissionais competentes e comprometidos. O melhor suporte técnico da região de Blumenau quando o assunto é Telecom."</p>
+        <div class="dep-autor">
+          <div class="dep-avatar">RK</div>
+          <div>
+            <p class="dep-nome">Roberto K.</p>
+            <p class="dep-cargo">Google Meu Negócio</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dep-card" style="background: var(--azul-claro); border-color: #C8D9F0;">
+        <div class="dep-stars">★★★★★</div>
+        <p class="dep-texto" style="color: var(--azul-escuro);">"Mais de 30 anos de experiência na área. Quando a gente liga, fala com alguém que entende do assunto. Isso vale muito."</p>
+        <div class="dep-autor">
+          <div class="dep-avatar" style="background: var(--azul); color: white;">AC</div>
+          <div>
+            <p class="dep-nome">Ana C.</p>
+            <p class="dep-cargo">Clínica — Blumenau, SC</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ATENDIMENTO LOCAL -->
+<section class="local">
+  <div class="local-inner">
+    <div>
+      <p class="section-label">Onde atuamos</p>
+      <h2 class="section-titulo">Suporte presencial em Blumenau e região</h2>
+      <p class="section-sub">Quando precisar de um técnico no escritório, temos equipe disponível. Não terceirizamos suporte.</p>
+      <div class="cidades-grid">
+        <div class="cidade-item">Blumenau e região de Santa Catarina</div>
+      </div>
+      <p class="local-remoto">Suporte remoto avançado para demais cidades de Santa Catarina e Brasil.</p>
+    </div>
+    <div>
+      <div class="local-unifique">
+        <span class="unifique-label">Parceiro credenciado</span>
+        <p><strong>Sulcomm é parceiro oficial da Unifique Telecom</strong>, eleita a melhor provedora de internet e telefonia em Santa Catarina. Isso significa que você conta com a infraestrutura de um dos melhores provedores do estado, com o suporte próximo e personalizado da Sulcomm.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="container">
+    <p class="section-label" style="text-align:center;">Próximo passo</p>
+    <h2 class="section-titulo">Pronto para atender melhor e crescer mais?</h2>
+    <p class="section-sub">Uma conversa de 20 minutos é suficiente para entender o que sua empresa precisa. Sem compromisso, sem burocracia.</p>
+    <div class="cta-final-btns">
+      <a href="https://api.whatsapp.com/send?phone=554730419005&text=Ol%C3%A1%2C+vim+pelo+site+e+gostaria+de+uma+proposta+para+telefonia+VoIP+para+minha+empresa." class="btn-whats" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.122 1.528 5.859L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.651-.52-5.165-1.424l-.371-.22-3.763.896.912-3.667-.242-.378A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Falar com especialista agora
+      </a>
+      <a href="#formulario" class="btn-proposta">Solicitar proposta por e-mail</a>
+    </div>
+    <p class="cta-nota">Atendimento de segunda a sexta, 8h às 18h. Resposta rápida via WhatsApp.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p><strong>Sulcomm Tecnologia</strong> &nbsp;·&nbsp; R. Pomerode, 807 — Blumenau, SC &nbsp;·&nbsp; (47) 3041-9005 &nbsp;·&nbsp; © 2026 Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('lead-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var btn = this.querySelector('.btn-form');
+  btn.textContent = 'Enviando...';
+  btn.disabled = true;
+
+  var nome = document.getElementById('nome').value;
+  var tel = document.getElementById('telefone').value;
+  var empresa = document.getElementById('empresa').value;
+
+  var msg = encodeURIComponent(
+    'Olá! Vim pelo site e quero saber mais sobre a telefonia VoIP para a ' + empresa + '.\n' +
+    'Nome: ' + nome + '\nTelefone: ' + tel
+  );
+
+  setTimeout(function() {
+    window.open('https://api.whatsapp.com/send?phone=554730419005&text=' + msg, '_blank');
+    btn.textContent = 'Proposta enviada!';
+    btn.style.background = '#1B7A4E';
+  }, 600);
+});
+</script>
+
+<!-- WHATSAPP FLUTUANTE -->
+<a href="https://api.whatsapp.com/send?phone=554730419005&text=Ol%C3%A1%2C+vim+pelo+site+e+gostaria+de+um+or%C3%A7amento." target="_blank" rel="noopener" id="whats-float" aria-label="Falar no WhatsApp" style="
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 999;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25D366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(37,211,102,0.45), 0 2px 6px rgba(0,0,0,0.15);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.122 1.528 5.859L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.651-.52-5.165-1.424l-.371-.22-3.763.896.912-3.667-.242-.378A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+  </svg>
+</a>
+<style>
+  #whats-float:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(37,211,102,0.55), 0 2px 8px rgba(0,0,0,0.18);
+  }
+  @media (max-width: 768px) {
+    #whats-float { bottom: 20px; right: 20px; width: 52px; height: 52px; }
+    #whats-float svg { width: 26px; height: 26px; }
+  }
+</style>
+
+</body>
+</html>
